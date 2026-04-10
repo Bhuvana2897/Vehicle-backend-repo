@@ -1,0 +1,36 @@
+{
+  "name": "vechile-backend-repo",
+  "version": "1.0.0",
+  "description": "This a Vehicle rental  application  that is by React for frontend and node. js with Express for the backend . The application allows the users to browse list of vehicle , User can book a ride and manage their profiles.",
+  "keywords": [
+    "nodejs",
+    "expressjs",
+    "mongodb",
+    "restful",
+    "api"
+  ],
+  "homepage": "https://github.com/Bhuvana2897/Vehicle-backend-repo#readme",
+  "bugs": {
+    "url": "https://github.com/Bhuvana2897/Vehicle-backend-repo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bhuvana2897/Vehicle-backend-repo.git"
+  },
+  "license": "ISC",
+  "author": "Bhuvaneshwari",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
