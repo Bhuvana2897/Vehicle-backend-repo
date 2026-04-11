@@ -12,13 +12,14 @@ mongoose
     .connect(MONGODB_URI)
     .then(() =>{
         console.log('Connected to MongoDB database...');
-
+        
+       
         app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}...`);
 })
     })
     .catch((error) => {
-        console.log('Error connecting to MongoDB database...',error.message);
+        console.log('Error connecting to MongoDB database...',error.message)
     })
 
    

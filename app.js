@@ -1,11 +1,13 @@
 const express = require('express');
+const authRouter = require('./routes/authRoutes');
 
 const app = express();
 
+//middleware to parse the body of the request
+app.use(express.json());
+app.use('/api/v1/auth',authRouter); 
 
 
-app.get('/', (req, res) => {
-    res.send('Hello World!');
-});
+
 
 module.exports = app;
