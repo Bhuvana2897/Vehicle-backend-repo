@@ -1,6 +1,16 @@
 const express = require('express');
-const { register } = require('../controllers/authController');
+const { register, login, logout } = require('../controllers/authController');
 const authRouter = express.Router();
+const { getMe } = require('../controllers/authController');
+const { isAuthenticated } = require('../middlewares/auth');
 
-authRouter.post('/register',register)
-    module.exports = authRouter;
+//public routes
+
+authRouter.post('/register',register);
+authRouter.post('/login',login);
+
+//protected routes
+authRouter.get('/getMe',isAuthenticated,getMe);
+authRouter.post('/logout',isAuthenticated,logout); 
+
+ module.exports = authRouter;

@@ -1,3 +1,5 @@
+
+require('dotenv').config();
 const mongoose = require('mongoose');
 const dns = require('dns');
 const { MONGODB_URI, PORT } = require('./utils/config');
